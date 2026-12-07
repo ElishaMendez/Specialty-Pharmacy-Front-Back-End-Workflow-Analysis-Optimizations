@@ -84,7 +84,7 @@ Cycle times (process time only, no waiting) come out to about **1.7 minutes for 
 
 The way I think about it is like a highway. Filling tablets has 12 techs, so it's a wide road with a lot of lanes. Labeling and shipping tablets has only 3, so that's where the traffic jam happens.
 
-[Add one line explaining that the process map uses 25–30 sec per fill but the calculator uses 60 sec.]
+Below is the overview page from my initial Excel dashboard & Power Bi dashboard. More examples are included throughout the report. The entire interactive dashboard can be downloaded <a href="(https://github.com/ElishaMendez/Specialty-Pharmacy-Front-Back-End-Workflow-Analysis-Optimizations/blob/main/images/forecastmodelbackend.JPG)" download>here.</a>
 
 # Part 3: Schedule Model
 

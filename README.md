@@ -57,5 +57,5 @@ Based on the model, the following are worth testing:
 # Reflection
 
 **The biggest thing I learned: filling is only about 25% of the whole workflow.**
-I started by modeling the filling process, because that's where the output numbers come from. Building the model showed me that filling is only a quarter of the work. The other stages (prefill, packing and shipping) have to keep moving too, and they depend on each other. A bottleneck can appear at any stage, and a fast filling line doesn't help if packing or shipping can't keep up.
+I started by modeling the filling process, because that's where the output numbers come from. Building the model showed me that filling is only a quarter of the work. The other stages (Pharmacist Verification, packing and shipping) have to keep moving too, and they depend on each other. A bottleneck can appear at any stage, and a fast filling line doesn't help if packing or shipping can't keep up.
 

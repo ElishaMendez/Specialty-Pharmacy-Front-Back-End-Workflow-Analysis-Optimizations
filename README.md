@@ -28,9 +28,5 @@ Below is the overview page from my initial Excel dashboard & Power Bi dashboard.
   <img src="" height="900" width="480"/>
 </div>
 
-# Insights Deep Dive
-- **Front-Loaded Production Cycles**
-Production consistently peaks on Mondays and declines through Friday due to cold-chain shipping constraints. Since temperature-sensitive medications cannot ship on Fridays, production is intentionally front-loaded to ensure all cold-chain orders are completed and shipped by 4:00 p.m. earlier in the week. This policy directly drives the weekly output trend.
-
 # Recommendations
 - **Friday Prep Strategy:** 

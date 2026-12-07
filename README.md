@@ -70,34 +70,32 @@ Based on the model, the following are worth testing:
 
 # Recommendations
 
-Based on the schedule model and the process map, these are the changes I would test.
+Here's what I'd try based on the schedule model and the process map.
 
-1. **Manage the whole line, not just filling.**
-   The process map shows filling is only a fraction of the workflow, and the slowest stage decides how many orders get out the door. Targets and staffing should be set for the slowest stage at any given time (fill in the initial layout, shipping after the workload shift), not only for fill output.
+1. **Look at the whole line, not just filling.**
+   When I built the process map, I realized filling is only a piece of the workflow, and whichever stage is slowest sets the pace for everyone else. So I'd set targets and staffing around the slowest stage at any point in the day. That's fill in the original setup and shipping after the workload shift.
 
-2. **Treat reassigning fillers as a tradeoff, not a loss.**
-   In the schedule model, moving fillers to packing and shipping accounts for 572.5 lost fill orders (about 47% of the total loss). After the workload shift, shipping becomes the slowest stage at 25–30 seconds per order, so those moves are what keep the new constraint staffed. Reassign only when packing or shipping is the one holding up the line.
+2. **Think of moving fillers as a tradeoff, not just lost output.**
+   In my schedule model, pulling fillers to packing and shipping cost about 572.5 orders of fill output, which is nearly half of the total loss. But after the shift, shipping becomes the slowest step, and those moves are what keep it covered. I'd only pull someone when packing or shipping is the part actually holding things up.
 
-3. **When reassigning, move the lowest-rate fillers first.**
-   Fill rates range from 46 to 92 orders per hour. Moving a 46/hr technician costs half the fill output of moving a 92/hr one, so protect the fastest fillers.
+3. **Pull the slower fillers first.**
+   Fill rates on the team range from 46 to 92 orders an hour. Moving a 46/hr person costs half as much fill output as moving a 92/hr person, so I'd keep the fastest fillers on filling.
 
-4. **Use smaller totes (15 instead of 30) to get work downstream sooner.**
-   A 15-order tote leaves the fill stage in about 2.5–3.75 minutes instead of 12.5–15, so verification and shipping start earlier and wait less. This would need to be tested on the floor to confirm it doesn't add handling time.
+4. **Try smaller totes (15 instead of 30).**
+   A 15-order tote finishes filling in about 2.5 to 3.75 minutes instead of 12.5 to 15. That gets work to verification and shipping sooner, so they spend less time waiting. I'd test this on the floor first to make sure the extra handling doesn't cancel out the gain.
 
-5. **Watch the next constraint.**
-   Shipping and Tech Check are marked red because they sit directly behind the slowest stage. Speeding up one stage without checking the next one only moves the pile-up. Check these two stages whenever fill speed or staffing changes.
+5. **Keep an eye on the next bottleneck.**
+   Shipping and Tech Check are marked red on my map because they sit right behind the slowest step. If I speed up one stage, the pile-up just moves down the line, so I'd check those two whenever fill speed or staffing changes.
 
-6. **Check progress at each stage, not only at the end.**
-   Use the schedule model's checkpoints (about 2,354 orders by 12:00 PM, 2,935 by 1:30 PM and 3,600 by 3:30 PM) and compare them with real counts. If the team is behind, check where orders are waiting before moving people.
+6. **Check progress during the day, not just at the end.**
+   My model gives checkpoints of about 2,354 orders by 12:00 PM, 2,935 by 1:30 PM and 3,600 by 3:30 PM. If the team is behind, I'd look at where orders are stacking up before moving people around.
 
-7. **Stagger breaks as well as lunches.**
-   Lunches are already staggered. Breaks are modeled as all 10 technicians at once, which causes a dip across every stage. Staggering them would keep coverage steady.
+7. **Stagger breaks too.**
+   Lunches are already staggered, but my model has all 10 techs taking breaks at once, which slows every stage at the same time. Spreading them out would keep coverage steadier.
 
-**Caveats and next steps**
-- These are recommendations from the model and map, not tested results. The process-map times are ranges, so the effect of each change should be measured on a real shift.
-- The schedule model counts only fill output. The next step is to extend it to packing and shipping so the real net effect of each reassignment is visible.
-
-**Limitations and next steps:** The model counts only fill output. Work gained in packing and shipping from reassigned fillers isn't valued, so the cost of reassignment may be overstated. Extending the model to include packing and shipping output would show the real net tradeoff.
+**Limitations and next steps**
+- These ideas come from my model and process map, so I haven't tested them yet. The map times are ranges, so I'd want to measure the results on a real shift.
+- My schedule model only counts filling. Next, I'd add packing and shipping so I can see the real net effect of moving someone.
 
 # Reflection
 

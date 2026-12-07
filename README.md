@@ -29,7 +29,7 @@ The workbook has two sheets:
 
 ### Overview of Findings
 
-- **Potential output is 4,815 orders** for the day if every technician fills continuously.
+- **Potential output is 4,815 orders** for the day if every technician and process flow is continuous.
 - **Lost output is 1,214.5 orders (about 25%)**, leaving **3,600.5 orders of actual output**.
 - Where the loss comes from:
 
@@ -57,3 +57,9 @@ Based on the model, the following are worth testing:
 5. **Use the checkpoints during the shift.** Compare actual orders at 12:00 PM and 1:30 PM against the targets. If the team is behind, adjust reassignments early.
 
 **Limitations and next steps:** The model counts only fill output. Work gained in packing and shipping from reassigned fillers isn't valued, so the cost of reassignment may be overstated. Extending the model to include packing and shipping output would show the real net tradeoff.
+
+# Reflection
+
+**The biggest thing I learned: filling is only about 25% of the whole workflow.**
+I started by modeling the filling process, because that's where the output numbers come from. Building the model showed me that filling is only a quarter of the work. The other stages (prefill, packing and shipping) have to keep moving too, and they depend on each other. A bottleneck can appear at any stage, and a fast filling line doesn't help if packing or shipping can't keep up.
+

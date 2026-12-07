@@ -70,6 +70,8 @@ Based on the model, the following are worth testing:
 
 # Recommendations
 
+# Recommendations
+
 Here's what I'd try based on the schedule model and the process map.
 
 1. **Look at the whole line, not just filling.**

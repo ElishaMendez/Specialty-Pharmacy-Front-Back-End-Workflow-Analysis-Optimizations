@@ -66,12 +66,6 @@ I tested moving work out of the fill stage and splitting totes into 15 orders:
 
 # Recommendations
 
-Based on the model, the following are worth testing:
-
-# Recommendations
-
-# Recommendations
-
 Here's what I'd try based on the schedule model and the process map.
 
 1. When I built the process map, I realized filling is only a piece of the workflow, and whichever stage is slowest sets the pace for everyone else. So I'd set targets and staffing around the slowest stage at any point in the day. That's fill in the original setup and shipping after the workload shift.

@@ -41,11 +41,7 @@ The workbook has two sheets:
 
 - **Reassigning fillers is the largest single source of lost fill output**, larger than breaks and lunches combined.
 - **Checkpoints:** about 2,354 orders by 12:00 PM, 2,935 by 1:30 PM and 3,600 by 3:30 PM.
-
-<div align="center">
-  <img src="images/Excel workflow optimization.JPG" height="900" width="480"/>
-</div>
-
+- 
 # Recommendations
 
 Based on the model, the following are worth testing:

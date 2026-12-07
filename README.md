@@ -74,30 +74,19 @@ Based on the model, the following are worth testing:
 
 Here's what I'd try based on the schedule model and the process map.
 
-1. **Look at the whole line, not just filling.**
-   When I built the process map, I realized filling is only a piece of the workflow, and whichever stage is slowest sets the pace for everyone else. So I'd set targets and staffing around the slowest stage at any point in the day. That's fill in the original setup and shipping after the workload shift.
+1. When I built the process map, I realized filling is only a piece of the workflow, and whichever stage is slowest sets the pace for everyone else. So I'd set targets and staffing around the slowest stage at any point in the day. That's fill in the original setup and shipping after the workload shift.
 
-2. **Think of moving fillers as a tradeoff, not just lost output.**
-   In my schedule model, pulling fillers to packing and shipping cost about 572.5 orders of fill output, which is nearly half of the total loss. But after the shift, shipping becomes the slowest step, and those moves are what keep it covered. I'd only pull someone when packing or shipping is the part actually holding things up.
+2. In my schedule model, pulling fillers to packing and shipping cost about 572.5 orders of fill output, which is nearly half of the total loss. But after the shift, shipping becomes the slowest step, and those moves are what keep it covered. I'd only pull someone when packing or shipping is the part actually holding things up.
 
-3. **Pull the slower fillers first.**
-   Fill rates on the team range from 46 to 92 orders an hour. Moving a 46/hr person costs half as much fill output as moving a 92/hr person, so I'd keep the fastest fillers on filling.
+3. Fill rates on the team range from 46 to 92 orders an hour. Moving a 46/hr person costs half as much fill output as moving a 92/hr person, so I'd keep the fastest fillers on filling.
 
-4. **Try smaller totes (15 instead of 30).**
-   A 15-order tote finishes filling in about 2.5 to 3.75 minutes instead of 12.5 to 15. That gets work to verification and shipping sooner, so they spend less time waiting. I'd test this on the floor first to make sure the extra handling doesn't cancel out the gain.
+4. A 15-order tote finishes filling in about 2.5 to 3.75 minutes instead of 12.5 to 15. That gets work to verification and shipping sooner, so they spend less time waiting. I'd test this on the floor first to make sure the extra handling doesn't cancel out the gain.
 
-5. **Keep an eye on the next bottleneck.**
-   Shipping and Tech Check are marked red on my map because they sit right behind the slowest step. If I speed up one stage, the pile-up just moves down the line, so I'd check those two whenever fill speed or staffing changes.
+5. Shipping and Tech Check are marked red on my map because they sit right behind the slowest step. If I speed up one stage, the pile-up just moves down the line, so I'd check those two whenever fill speed or staffing changes.
 
-6. **Check progress during the day, not just at the end.**
-   My model gives checkpoints of about 2,354 orders by 12:00 PM, 2,935 by 1:30 PM and 3,600 by 3:30 PM. If the team is behind, I'd look at where orders are stacking up before moving people around.
+6. My model gives checkpoints of about 2,354 orders by 12:00 PM, 2,935 by 1:30 PM and 3,600 by 3:30 PM. If the team is behind, I'd look at where orders are stacking up before moving people around.
 
-7. **Stagger breaks too.**
-   Lunches are already staggered, but my model has all 10 techs taking breaks at once, which slows every stage at the same time. Spreading them out would keep coverage steadier.
-
-**Limitations and next steps**
-- These ideas come from my model and process map, so I haven't tested them yet. The map times are ranges, so I'd want to measure the results on a real shift.
-- My schedule model only counts filling. Next, I'd add packing and shipping so I can see the real net effect of moving someone.
+7. Lunches are already staggered, but my model has all 10 techs taking breaks at once, which slows every stage at the same time. Spreading them out would keep coverage steadier.
 
 # Reflection
 

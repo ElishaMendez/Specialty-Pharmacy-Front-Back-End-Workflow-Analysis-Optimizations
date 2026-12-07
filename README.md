@@ -39,10 +39,6 @@ I built everything in Excel. The workbooks are:
 - **Schedule model:** The team could produce **4,815 orders** if everyone filled all day. After breaks (321), lunches (321) and moving fillers to packing and shipping (572.5), actual output is about **3,600 orders**, a loss of roughly 25%.
 - **Big takeaway:** Moving fillers was the largest source of lost fill output (about 47% of the loss). But once I saw the process map, I realized it's not just a loss. It keeps the next bottleneck staffed.
 
-<div align="center">
-  <img src="images/Excel workflow optimization.JPG" height="900" width="480"/>
-</div>
-
 # Part 1: Process Map
 
 I mapped the workflow from start to finish: **Fill Tech → Pharmacist Verification → Shipper → Tech Check → Ice Packing / Taper → Finish (pallet)**.

@@ -5,10 +5,6 @@
 This project analyzes workflow data created through this cross-team interaction to understand how scheduling decisions, communication volume, and production capacity align in practice. The analysis focuses on:
 
 
-<p>An interactive PowerBI dashboard can be downloaded <a href="https://raw.githubusercontent.com/ElishaMendez/Compounding-Workflow-Analysis-Pharmacy-Operations-Project-/main/Estimated%20Totals%20for%20Compounding%202025-2026.pbix" download>here.</a></p>
-
-<p>Excel Dashboard and data sheet <a href="https://raw.githubusercontent.com/ElishaMendez/Compounding-Workflow-Analysis-Pharmacy-Operations-Project-/main/Estimated%20Totals%20for%20Compounding%202025-2026.xlsx" download>here.</a></p>
-
 # Data Structure Overview
 - **Primary Source:** Manual extraction from the pharmacy's compounding calendar system
 - **Collection Period:** 2 months of operational data 

@@ -24,8 +24,7 @@ This project analyzes workflow data created through this cross-team interaction 
 Below is the overview page from my initial Excel dashboard & Power Bi dashboard. More examples are included throughout the report. The entire interactive dashboard can be downloaded <a href="[path/to/file.xlsx](https://github.com/ElishaMendez/Compounding-Pharmacy-Workflow-Analysis-Project/blob/main/Estimated%20Totals%20for%20Compounding%202025-2026.xlsx)" download>here.</a>
 
 <div align="center">
-  <img src="" height="900" width="480"/>
-  <img src="" height="900" width="480"/>
+  <img src="images/Excel workflow optimization.JPG" height="900" width="480"/>
 </div>
 
 # Recommendations

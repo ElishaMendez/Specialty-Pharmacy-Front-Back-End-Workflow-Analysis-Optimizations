@@ -24,6 +24,28 @@ The workbook has two sheets:
 **2. Productive hours**
 - Scheduled filling hours per technician: 6 full-time fillers at 8 hrs, plus 4 fillers pulled to other stations at 4 to 5 hrs.
 - Hours remaining after the two 15-minute breaks.
+# Process Map
+
+To see where work builds up, I mapped the workflow from start to finish: **Fill Tech → Pharmacist Verification → Shipper → Tech Check → Ice Packing / Taper → Finish (pallet)**. For each stage I recorded the time per order and per tote.
+
+<div align="center">
+  <img src="images/Process_Map_Rebalancing.JPG" width="800"/>
+</div>
+
+**Initial workflow (tote of 30)**
+- **Filling is the slowest step at 25–30 seconds per order** (12.5–15 minutes per tote). It's flagged yellow as the limiting stage.
+- Pharmacist verification is fast (3–6 sec per order), so it rarely holds anything up.
+- The shipper (10–15 sec) and tech check (10–12 sec) are marked red, since they sit right behind the slowest stage and are the next to overload if filling speeds up.
+
+**Shifting workload (tote of 15)**
+I tested moving work out of the fill stage and splitting totes into 15 orders:
+- Fill drops to **10–15 seconds per order** (about 2.5–3.75 minutes per tote).
+- The shipper rises to **25–30 seconds per order**, so the constraint moves from filling to shipping.
+- Verification and tech check stay the same.
+
+**What the map showed me**
+- Moving work between stages doesn't make the whole line faster. It moves the slowest step. Per-order hands-on time is about 55 seconds in both versions (midpoints), and the slowest stage is about 27 seconds in both.
+- After the shift, filling is only about **25% of the per-order hands-on time** (about 12.5 of 55.5 sec), which is why the filling model alone can't predict total output.
 
 # Executive Summary
 

@@ -102,6 +102,8 @@ I wanted to see what a real day looks like once lunches, breaks and reassignment
 - **Actual output:** about **3,600 orders**.
 - **Checkpoints:** about 2,354 orders by 12:00 PM, 2,935 by 1:30 PM and 3,600 by 3:30 PM.
 
+<img src="images/Scheduling model.JPG" alt="Forecast Model" width="800">
+
 # Recommendations
 
 Here's what I'd test based on all three parts:
